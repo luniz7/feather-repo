@@ -1,0 +1,34 @@
+{
+  "name": "Feather Repo",
+  "identifier": "com.luniz7.featherrepo",
+  "subtitle": "Unofficial IPA repository",
+  "description": "Direct links to original releases.",
+  "iconURL": "https://luniz7.github.io/feather-repo/cyanide.png",
+  "apps": [
+    {
+      "name": "Cyanide",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "Cyanide Developers",
+      "localizedDescription": "Cyanide Terminus Beta 6",
+      "iconURL": "https://luniz7.github.io/feather-repo/cyanide.png",
+      "version": "2.0.8",
+      "versionDate": "2026-12-29T14:47:25Z",
+      "versionDescription": "Beta 6",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-6/Cyanide-2.0.8-beta6.ipa",
+      "size": 7976119,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.0.8",
+          "buildVersion": "2000008",
+          "date": "2026-12-29T14:47:25Z",
+          "localizedDescription": "Beta 6",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-6/Cyanide-2.0.8-beta6.ipa",
+          "size": 7976119,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
