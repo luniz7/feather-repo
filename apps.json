@@ -3,7 +3,7 @@
   "identifier": "com.luniz7.featherrepo",
   "subtitle": "Unofficial IPA repository",
   "description": "Direct links to original releases.",
-  "iconURL": "https://luniz7.github.io/feather-repo/cyanide.png",
+  "iconURL": "https://luniz7.github.io/feather-repo/repo.png",
   "apps": [
     {
       "name": "Cyanide",
