@@ -28,6 +28,30 @@
           "minOSVersion": "16.0"
         }
       ]
+    },
+    {
+      "name": "Lara-F2",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "ossieandco",
+      "localizedDescription": "Lara-F2 with Cylinder",
+      "iconURL": "https://luniz7.github.io/feather-repo/lara.png",
+      "version": "1.1.3",
+      "versionDate": "2026-12-29T01:08:51Z",
+      "versionDescription": "lara-f2 v1.1.3 with Cylinder (iPhone Duo)",
+      "downloadURL": "https://github.com/ossieandco/lara-f2/releases/download/v1.1.3-cylinder/lara-f2-cylinder.ipa",
+      "size": 14363837,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.1.3",
+          "buildVersion": "47",
+          "date": "2026-12-29T01:08:51Z",
+          "localizedDescription": "lara-f2 v1.1.3 with Cylinder (iPhone Duo)",
+          "downloadURL": "https://github.com/ossieandco/lara-f2/releases/download/v1.1.3-cylinder/lara-f2-cylinder.ipa",
+          "size": 14363837,
+          "minOSVersion": "16.0"
+        }
+      ]
     }
   ],
   "news": []

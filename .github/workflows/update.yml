@@ -42,7 +42,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add apps.json
           if ! git diff --cached --quiet; then
-            git commit -m "Automatically update Cyanide"
+            git commit -m "Automatically update repository apps"
             git push
           fi
 
@@ -52,7 +52,7 @@ jobs:
       - name: Prepare website
         run: |
           mkdir -p public
-          cp apps.json cyanide.png .nojekyll public/
+          cp apps.json cyanide.png lara.png .nojekyll public/
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
