@@ -4,6 +4,9 @@ import hashlib
 import plistlib
 import zipfile
 import urllib.request
+import urllib.error
+import time
+import os
 from pathlib import Path
 
 APPS = {
@@ -12,12 +15,37 @@ APPS = {
 }
 
 def fetch(url):
-    request = urllib.request.Request(
-        url,
-        headers={"User-Agent": "Luniz7-Repo-Updater"}
-    )
-    with urllib.request.urlopen(request, timeout=120) as r:
-        return r.read()
+    headers = {
+        "User-Agent": "Luniz7-Repo-Updater"
+    }
+
+    token = os.environ.get("GH_TOKEN")
+
+    if token and url.startswith("https://api.github.com/"):
+        headers["Authorization"] = f"Bearer {token}"
+
+    for attempt in range(5):
+        try:
+            request = urllib.request.Request(
+                url, headers=headers
+            )
+            with urllib.request.urlopen(
+                request, timeout=120
+            ) as response:
+                return response.read()
+
+        except (urllib.error.URLError, TimeoutError) as error:
+            if isinstance(error, urllib.error.HTTPError):
+                if error.code not in (429, 500, 502, 503, 504):
+                    raise
+
+            if attempt == 4:
+                raise
+
+            delay = 5 * (2 ** attempt)
+            print(f"Retry {attempt + 1}/4 in {delay}s: {error}")
+            time.sleep(delay)
+
 
 def update(app, upstream):
     releases = json.loads(fetch(
