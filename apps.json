@@ -11,13 +11,22 @@
       "developerName": "Cyanide Developers",
       "localizedDescription": "Cyanide Terminus Beta 6",
       "iconURL": "https://luniz7.github.io/feather-repo/cyanide.png",
-      "version": "2.0.8",
-      "versionDate": "2026-12-29T14:47:25Z",
-      "versionDescription": "Beta 6",
-      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-6/Cyanide-2.0.8-beta6.ipa",
-      "size": 7976119,
-      "minOSVersion": "16.0",
+      "version": "2.0.9",
+      "versionDate": "2026-12-29T21:34:07Z",
+      "versionDescription": "beta-7",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-7/Cyanide-2.0.9-beta7.ipa",
+      "size": 7961073,
+      "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "2.0.9",
+          "buildVersion": "2000009",
+          "date": "2026-12-29T21:34:07Z",
+          "localizedDescription": "beta-7",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-7/Cyanide-2.0.9-beta7.ipa",
+          "size": 7961073,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.8",
           "buildVersion": "2000008",
