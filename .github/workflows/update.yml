@@ -12,6 +12,7 @@ on:
       - 'apps.json'
       - 'cyanide.png'
       - 'lara.png'
+      - 'samae.png'
 
 permissions:
   contents: write
@@ -55,7 +56,7 @@ jobs:
       - name: Prepare website
         run: |
           mkdir -p public
-          cp apps.json cyanide.png lara.png .nojekyll public/
+          cp apps.json cyanide.png lara.png samae.png .nojekyll public/
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v5

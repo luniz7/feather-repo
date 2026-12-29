@@ -11,7 +11,8 @@ from pathlib import Path
 
 APPS = {
     "com.zeroxjf.ios-cyanide1": "kolbicz/Cyanide-terminus",
-    "com.roooot.lara": "ossieandco/lara-f2"
+    "com.roooot.lara": "ossieandco/lara-f2",
+    "com.hitori.samae": "Mikasa-san/Samae"
 }
 
 def fetch(url):
