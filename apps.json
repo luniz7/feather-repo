@@ -72,26 +72,26 @@
       ]
     },
     {
-      "name": "Lara-F2",
+      "name": "Better Lara-F2",
       "bundleIdentifier": "com.roooot.lara",
-      "developerName": "Ping-2o",
-      "localizedDescription": "Lara-F2 Terminus",
+      "developerName": "Eld3rly",
+      "localizedDescription": "Better Lara-F2 by Eld3rly",
       "iconURL": "https://luniz7.github.io/feather-repo/lara.png",
-      "version": "2.0.4",
-      "versionDate": "2026-12-28T20:35:38Z",
-      "versionDescription": "v2.0.4-terminus \u2014 MTE aned panic fix (socket default + pipe-count mitigation)",
-      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
-      "size": 15668370,
-      "minOSVersion": "16.0",
+      "version": "2.2.0",
+      "versionDate": "2026-12-30T16:00:38Z",
+      "versionDescription": "Better lara-f2 2.2.0 (build 144) \u2014 M1 iPad wide-VA fix, iOS 26+ mis.db Unblacklist, 24A5370h Terminus",
+      "downloadURL": "https://github.com/Eld3rly/lara-f2/releases/download/v2.2.0/lara-f2.ipa",
+      "size": 15040463,
+      "minOSVersion": "26.0",
       "versions": [
         {
-          "version": "2.0.4",
-          "buildVersion": "52",
-          "date": "2026-12-28T20:35:38Z",
-          "localizedDescription": "v2.0.4-terminus \u2014 MTE aned panic fix (socket default + pipe-count mitigation)",
-          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
-          "size": 15668370,
-          "minOSVersion": "16.0"
+          "version": "2.2.0",
+          "buildVersion": "144",
+          "date": "2026-12-30T16:00:38Z",
+          "localizedDescription": "Better lara-f2 2.2.0 (build 144) \u2014 M1 iPad wide-VA fix, iOS 26+ mis.db Unblacklist, 24A5370h Terminus",
+          "downloadURL": "https://github.com/Eld3rly/lara-f2/releases/download/v2.2.0/lara-f2.ipa",
+          "size": 15040463,
+          "minOSVersion": "26.0"
         }
       ]
     }

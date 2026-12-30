@@ -10,7 +10,7 @@ import os
 from pathlib import Path
 
 APPS = {
-    "com.roooot.lara": "Ping-2o/lara-f2",
+    "com.roooot.lara": "Eld3rly/lara-f2",
     "com.zeroxjf.ios-cyanide1": "kolbicz/Cyanide-terminus",
     "com.hitori.samae": "Mikasa-san/Samae"
 }
