@@ -96,12 +96,21 @@
       "localizedDescription": "Better Lara-F2 by Eld3rly",
       "iconURL": "https://luniz7.github.io/feather-repo/lara.png",
       "version": "2.2.1",
-      "versionDate": "2026-12-30T22:58:53Z",
-      "versionDescription": "v2.2.1-build165",
-      "downloadURL": "https://github.com/Eld3rly/lara-f2/releases/download/v2.2.1-build165/lara-f2.ipa",
-      "size": 15149066,
+      "versionDate": "2026-12-31T00:15:25Z",
+      "versionDescription": "v2.2.1-build170",
+      "downloadURL": "https://github.com/Eld3rly/lara-f2/releases/download/v2.2.1-build170/lara-f2-safe-build170-signed.ipa",
+      "size": 15166366,
       "minOSVersion": "26.0",
       "versions": [
+        {
+          "version": "2.2.1",
+          "buildVersion": "170",
+          "date": "2026-12-31T00:15:25Z",
+          "localizedDescription": "v2.2.1-build170",
+          "downloadURL": "https://github.com/Eld3rly/lara-f2/releases/download/v2.2.1-build170/lara-f2-safe-build170-signed.ipa",
+          "size": 15166366,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "2.2.1",
           "buildVersion": "165",
