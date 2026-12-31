@@ -11,13 +11,22 @@
       "developerName": "Cyanide Developers",
       "localizedDescription": "Cyanide Terminus Beta 6",
       "iconURL": "https://luniz7.github.io/feather-repo/cyanide.png",
-      "version": "2.0.12",
-      "versionDate": "2026-12-31T14:34:57Z",
-      "versionDescription": "beta-10",
-      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10/Cyanide-2.0.12-beta10.ipa",
-      "size": 8393544,
+      "version": "2.0.13",
+      "versionDate": "2026-12-31T21:05:56Z",
+      "versionDescription": "beta-11",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
+      "size": 8439070,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "2.0.13",
+          "buildVersion": "2000013",
+          "date": "2026-12-31T21:05:56Z",
+          "localizedDescription": "beta-11",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
+          "size": 8439070,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.12",
           "buildVersion": "2000012",
@@ -123,12 +132,21 @@
       "localizedDescription": "Better Lara-F2 by Eld3rly",
       "iconURL": "https://luniz7.github.io/feather-repo/lara.png",
       "version": "2.2.4",
-      "versionDate": "2026-12-31T14:32:19Z",
-      "versionDescription": "v2.2.4-build182",
-      "downloadURL": "https://github.com/Eld3rly/lara-f2/releases/download/v2.2.4-build182/lara-f2-safe-build182-signed.ipa",
-      "size": 15190111,
+      "versionDate": "2026-12-31T19:10:46Z",
+      "versionDescription": "v2.2.4-build183",
+      "downloadURL": "https://github.com/Eld3rly/lara-f2/releases/download/v2.2.4-build183/lara-f2-safe-build183-signed.ipa",
+      "size": 15190991,
       "minOSVersion": "26.0",
       "versions": [
+        {
+          "version": "2.2.4",
+          "buildVersion": "183",
+          "date": "2026-12-31T19:10:46Z",
+          "localizedDescription": "v2.2.4-build183",
+          "downloadURL": "https://github.com/Eld3rly/lara-f2/releases/download/v2.2.4-build183/lara-f2-safe-build183-signed.ipa",
+          "size": 15190991,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "2.2.4",
           "buildVersion": "182",
