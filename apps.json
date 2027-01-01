@@ -12,12 +12,21 @@
       "localizedDescription": "Cyanide Terminus Beta 6",
       "iconURL": "https://luniz7.github.io/feather-repo/cyanide.png",
       "version": "2.0.13",
-      "versionDate": "2026-12-31T21:05:56Z",
-      "versionDescription": "beta-11",
-      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
-      "size": 8439070,
+      "versionDate": "2027-01-01T12:10:36Z",
+      "versionDescription": "beta-12-dynamic-diag",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12-dynamic-diag/Cyanide-2.0.13-beta12-dynamic-diag.ipa",
+      "size": 8466204,
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "2.0.13",
+          "buildVersion": "2000013",
+          "date": "2027-01-01T12:10:36Z",
+          "localizedDescription": "beta-12-dynamic-diag",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12-dynamic-diag/Cyanide-2.0.13-beta12-dynamic-diag.ipa",
+          "size": 8466204,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0.13",
           "buildVersion": "2000013",
