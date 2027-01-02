@@ -89,13 +89,22 @@
       "developerName": "Mikasa-san",
       "localizedDescription": "Samae",
       "iconURL": "https://luniz7.github.io/feather-repo/samae.png",
-      "version": "3.9.9",
-      "versionDate": "2027-01-01T16:08:35Z",
-      "versionDescription": "3.9.9",
-      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.9/Samae_3.9.9.ipa",
-      "size": 22845097,
+      "version": "3.9.11",
+      "versionDate": "2027-01-02T04:52:51Z",
+      "versionDescription": "3.9.11",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+      "size": 22918640,
       "minOSVersion": "26.0",
       "versions": [
+        {
+          "version": "3.9.11",
+          "buildVersion": "46",
+          "date": "2027-01-02T04:52:51Z",
+          "localizedDescription": "3.9.11",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.11/Samae_3.9.11.ipa",
+          "size": 22918640,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.9.9",
           "buildVersion": "44",
