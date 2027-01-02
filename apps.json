@@ -238,6 +238,30 @@
           "minOSVersion": "26.0"
         }
       ]
+    },
+    {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "localizedDescription": "jinsb",
+      "iconURL": "https://luniz7.github.io/feather-repo/jinsb.png",
+      "version": "2.6.0",
+      "versionDate": "2027-01-01T09:00:08Z",
+      "versionDescription": "jinsb 2.6.0",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+      "size": 4102203,
+      "minOSVersion": "26.5",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T09:00:08Z",
+          "localizedDescription": "jinsb 2.6.0",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+          "size": 4102203,
+          "minOSVersion": "26.5"
+        }
+      ]
     }
   ],
   "news": []
